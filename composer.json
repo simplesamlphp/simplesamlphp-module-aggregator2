@@ -24,7 +24,7 @@
         "php": "^8.3",
         "ext-dom": "*",
 
-        "robrichards/xmlseclibs": "^3.1",
+        "robrichards/xmlseclibs": "^5.0",
         "simplesamlphp/assert": "^2.0",
         "simplesamlphp/saml2": "^6.1",
         "simplesamlphp/simplesamlphp": "^2.5@dev",
